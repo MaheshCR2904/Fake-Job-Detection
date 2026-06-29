@@ -1,0 +1,116 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+@custom-variant light (&:where(.light, .light *));
+
+/* Global smooth transition for theme switching */
+html, body, header, nav, main, footer, div, span, p, h1, h2, h3, h4, table, tr, th, td, input, textarea, button {
+  transition: background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease, box-shadow 0.2s ease;
+}
+
+/* Base theme rules */
+html.dark {
+  background-color: #020617;
+  color: #f8fafc;
+}
+html.light {
+  background-color: #f8fafc;
+  color: #0f172a;
+}
+
+/* ========================================================= */
+/* LIGHT THEME MAPPINGS                                      */
+/* ========================================================= */
+
+/* Background overrides in light mode */
+html.light .bg-slate-950 {
+  background-color: #f8fafc !important;
+}
+html.light header.bg-slate-950\/70 {
+  background-color: rgba(255, 255, 255, 0.85) !important;
+}
+html.light nav.bg-slate-950\/60 {
+  background-color: rgba(241, 245, 249, 0.85) !important;
+}
+html.light .bg-slate-900\/60 {
+  background-color: #ffffff !important;
+  box-shadow: 0 4px 12px -2px rgba(0, 0, 0, 0.06), 0 2px 6px -1px rgba(0, 0, 0, 0.04) !important;
+}
+html.light .bg-slate-900 {
+  background-color: #ffffff !important;
+}
+html.light .bg-slate-800,
+html.light .bg-slate-800\/70,
+html.light .bg-slate-800\/80 {
+  background-color: #f1f5f9 !important;
+  color: #1e293b !important;
+}
+
+/* Keep code snippets looking like a dark IDE terminal even in light mode */
+html.light .code-terminal {
+  background-color: #0f172a !important;
+  color: #f8fafc !important;
+  box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.15) !important;
+}
+html.light .code-terminal .bg-slate-900\/90 {
+  background-color: #1e293b !important;
+}
+html.light .code-terminal .text-slate-100,
+html.light .code-terminal .text-slate-200,
+html.light .code-terminal .text-slate-300 {
+  color: #f8fafc !important;
+}
+html.light .code-terminal .text-slate-400 {
+  color: #94a3b8 !important;
+}
+html.light .code-terminal .text-slate-500,
+html.light .code-terminal .text-slate-600 {
+  color: #64748b !important;
+}
+
+/* Border overrides in light mode */
+html.light .border-slate-800\/80,
+html.light .border-slate-800\/60,
+html.light .border-slate-800,
+html.light .border-slate-700\/60,
+html.light .border-slate-700 {
+  border-color: #e2e8f0 !important;
+}
+
+/* Text overrides in light mode */
+html.light .text-slate-50,
+html.light .text-slate-100 {
+  color: #0f172a !important;
+}
+html.light .text-slate-200 {
+  color: #1e293b !important;
+}
+html.light .text-slate-300 {
+  color: #334155 !important;
+}
+html.light .text-slate-400 {
+  color: #64748b !important;
+}
+
+/* Input and Form Fields in light mode */
+html.light input,
+html.light textarea {
+  background-color: #ffffff !important;
+  color: #0f172a !important;
+  border-color: #cbd5e1 !important;
+}
+html.light input::placeholder,
+html.light textarea::placeholder {
+  color: #94a3b8 !important;
+}
+
+/* Table overrides in light mode */
+html.light table tbody tr:hover {
+  background-color: rgba(241, 245, 249, 0.8) !important;
+}
+
+/* Gradient text overrides in light mode for the main hero heading */
+html.light .hero-title-main {
+  background: linear-gradient(135deg, #0f172a 0%, #334155 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
